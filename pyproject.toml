@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dg13-asphalt-pbr"
+version = "0.1.0"
+description = "Physically-based procedural Japanese DG-13 crushed-asphalt PBR texture generator with decoupled Stage A/B MLIT & ISO 13473-1 auto-calibration"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "Pillow>=10.0",
+]
+keywords = ["pbr", "procedural-textures", "asphalt", "computer-graphics", "iso-13473-1", "mlit"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+
+[project.scripts]
+dg13-asphalt = "dg13_asphalt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
